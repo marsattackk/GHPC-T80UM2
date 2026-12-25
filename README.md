@@ -9,6 +9,9 @@ change between versions. It's a separate mod from my [T-90A](https://github.com/
 [T-90M](https://github.com/marsattackk/GHPC-T90M) and [Leclerc SXXI](https://github.com/marsattackk/GHPC-LeclercSXXI),
 and they all work fine installed together.
 
+Life's been busy lately, so I have less time to work on these mods. Updates and fixes will take longer than they used to.
+Thanks for being patient with me.
+
 <p align="center">
   <img src="docs/images/t80um2_hero.jpg" width="49%" alt="The T-80UM2 in GHPC">
   <img src="docs/images/t80um2_drozd.jpg" width="49%" alt="Drozd taking out an RPG grenade in front of the T-80UM2">
